@@ -9,6 +9,11 @@
 - a resistance response to the [2021 anti-woke pandemic](https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack)
 
 ## goals
+
+<details>
+
+<summary>goals</summary>
+  
 - seeking colaborators of all ilk
 - to build a decentralized woke mind network
 - outside the gaze of evil for-profit social media companies
@@ -16,6 +21,8 @@
 - resilient to web/infrastructure failure/attack
 - leverage git and other open source build tools
 - privacy protected by industrial strength encryption
+
+</details>
 
 ## stream
 
@@ -26,10 +33,12 @@
   - [apnews Updated 2026-09-16](https://apnews.com/article/trump-administration-federal-grants-cuts-edbdf9f49b1235bf38834417ef8dc130)
   - Trump administration has cut or frozen $177 billion in grants across every state, analysis shows
     
-- [crisis 2026](https://jht9629-nyu.github.io/crisis/) W. E. B. Du Bois started the
-[Crisis periodical in 1910](https://en.wikipedia.org/wiki/The_Crisis). This is a 2026 re-mix
-  
-- [deep thought](https://ep-visual-design.github.io/Pete-AI-Thoughts/) The Ownership Gap: Digital Capital...
+- [impact of closing USAID](https://www.google.com/search?q=impact+closing+usaid&rlz=1C5CHFA_enUS975US976&oq=impact+closing+usaid&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yDQgCEAAYhgMYgAQYigUyBwgDEAAY7wUyBwgEEAAY7wUyCggFEAAYgAQYogQyBwgGEAAY7wUyCggHEAAYgAQYogTSAQg1ODAyajBqN6gCALACAA&sourceid=chrome&ie=UTF-8)
+  - [One Year Later: The Effect of US ‘Chainsaw’ on Global Health](https://healthpolicy-watch.news/the-human-cost-one-year-after-the-us-took-a-chainsaw-to-global-health/)
+    - health policy watch: 757,314 deaths - Written: 2026-01-20, Accessed: 2026-06-17
+    - [Impact Metrics Dashboard](https://www.impactcounter.com/dashboard?view=table&sort=title&order=asc)
+  - [USAID shutdown has led to hundreds of thousands of deaths](https://hsph.harvard.edu/news/usaid-shutdown-has-led-to-hundreds-of-thousands-of-deaths/)
+    - Harvard School of Public Health - 2025-11-20
   
 - [Tracking U.S. Military Killings in Boat Attacks](https://www.nytimes.com/interactive/2025/10/29/us/us-caribbean-pacific-boat-strikes.html) Updated Oct. 27, 2026
   - 72 Strikes 244 Killed - accessed 2026-11-02
@@ -62,15 +71,13 @@
   - 2026: 17 in custody \| 2 outside custody - updated 2026-06-14
   - 2025: 29 in custody \| 9 outside custody
 
-- [impact of closing USAID](https://www.google.com/search?q=impact+closing+usaid&rlz=1C5CHFA_enUS975US976&oq=impact+closing+usaid&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yDQgCEAAYhgMYgAQYigUyBwgDEAAY7wUyBwgEEAAY7wUyCggFEAAYgAQYogQyBwgGEAAY7wUyCggHEAAYgAQYogTSAQg1ODAyajBqN6gCALACAA&sourceid=chrome&ie=UTF-8)
-  - [One Year Later: The Effect of US ‘Chainsaw’ on Global Health](https://healthpolicy-watch.news/the-human-cost-one-year-after-the-us-took-a-chainsaw-to-global-health/)
-    - health policy watch: 757,314 deaths - Written: 2026-01-20, Accessed: 2026-06-17
-    - [Impact Metrics Dashboard](https://www.impactcounter.com/dashboard?view=table&sort=title&order=asc)
-  - [USAID shutdown has led to hundreds of thousands of deaths](https://hsph.harvard.edu/news/usaid-shutdown-has-led-to-hundreds-of-thousands-of-deaths/)
-    - Harvard School of Public Health - 2025-11-20
-  
 - [W. E. B. Du Bois, ‘Black America’, 1932](https://credo.library.umass.edu/cgi-bin/pdf.cgi?id=scua:mums312-b229-i058)
+
+- [crisis 2026](https://jht9629-nyu.github.io/crisis/) W. E. B. Du Bois started the
+[Crisis periodical in 1910](https://en.wikipedia.org/wiki/The_Crisis). This is a 2026 re-mix
   
+- [deep thought](https://ep-visual-design.github.io/Pete-AI-Thoughts/) The Ownership Gap: Digital Capital...
+
 - [ruhabenjamin viral-justice](https://www.ruhabenjamin.com/viral-justice)
   
 - [heathercoxrichardson](https://heathercoxrichardson.substack.com/)
