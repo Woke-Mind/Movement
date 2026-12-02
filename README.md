@@ -40,7 +40,8 @@
   - [USAID shutdown has led to hundreds of thousands of deaths](https://hsph.harvard.edu/news/usaid-shutdown-has-led-to-hundreds-of-thousands-of-deaths/)
     - Harvard School of Public Health - 2025-11-20
   
-- [Tracking U.S. Military Killings in Boat Attacks](https://www.nytimes.com/interactive/2025/10/29/us/us-caribbean-pacific-boat-strikes.html) Updated Oct. 27, 2026
+- [Tracking U.S. Military Killings in Boat Attacks](https://www.nytimes.com/interactive/2025/10/29/us/us-caribbean-pacific-boat-strikes.html) Updated Dec. 1, 2026
+  - 73 Strikes 249 Killed - accessed 2026-12-02
   - 72 Strikes 244 Killed - accessed 2026-11-02
   - 71 Strikes 239 Killed - accessed 2026-10-06
   - 69 Strikes 230 Killed - accessed 2026-09-18
